@@ -1,4 +1,4 @@
-export type AgentDefinition = {
+  export type AgentDefinition = {
     schemaVersion: 1;
     instructions: string;
     model: { provider: "openai"; modelId: string };
