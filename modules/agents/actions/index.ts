@@ -44,12 +44,12 @@ export async function createBlankAgent() {
 
 export async function createFromTemplate() {
     const user = await requireAuth();
-    const template = getTemplate(templateID);
+    const template = getTemplate(templateId);
     
     if(!template) {
         throw new Error("Template not found")
     }
-    
+
     return prisma.agent.create({
         data: {
             userId: user.id,
