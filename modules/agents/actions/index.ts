@@ -3,6 +3,7 @@
 import { prisma } from "@/lib/db";
 import { requireAuth } from "@/modules/auth/actions";
 import { defaultDefinition } from "../lib/definition";
+import { getTemplate } from "../lib/templates";
 
 
 export async function listAgent() {
